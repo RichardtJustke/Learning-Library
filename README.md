@@ -740,7 +740,327 @@ https://github.com/microsoft/AI-For-Beginners
 15. **LLM University (Cohere — gratuito online)** — intermediário
 Projeto: Embeddings, busca semântica, RAG, fine-tuning de LLMs com projetos reais
 https://docs.cohere.com/docs/llmu
+Tenho tudo! Aqui vai tudo em texto direto:
 
+---
+
+## **TYPESCRIPT**
+
+1. **The Concise TypeScript Book (GitHub — gratuito e open source)** — iniciante
+Projeto: Sistema de tipos completo, generics, decorators, módulos com exemplos reais
+https://github.com/gibbok/typescript-book
+
+2. **TypeScript Handbook (oficial Microsoft — gratuito)** — iniciante
+Projeto: Tipagem de funções, interfaces, classes, unions, type guards
+https://www.typescriptlang.org/docs/handbook/intro.html
+
+3. **Mastering TypeScript 3 (Packt — gratuito)** — intermediário
+Projeto: App web completa com frameworks, testes unitários e de integração, design patterns
+https://www.packtpub.com/free-ebook/mastering-typescript-3-third-edition/9781789536706
+
+4. **TypeScript Deep Dive (Basarat — online gratuito)** — intermediário
+Projeto: Compiler options, decorators, mixins, projeto Node.js + TypeScript do zero
+https://basarat.gitbook.io/typescript/
+
+5. **TypeScript Succinctly (Syncfusion — gratuito)** — iniciante
+Projeto: Módulos, classes, herança, ambient declarations com libs JS existentes
+https://www.syncfusion.com/succinctly-free-ebooks/typescript
+
+6. **TypeScript Notes for Professionals (GoalKicker — gratuito PDF)** — intermediário
+Projeto: 100+ exemplos: async/await tipado, generics avançados, mapped types
+https://goalkicker.com/TypeScriptBook2/
+
+7. **Essential TypeScript (FreeComputerBooks)** — intermediário
+Projeto: App React+TypeScript com componentes tipados, estado, props e routing
+https://freecomputerbooks.com/Essential-TypeScript.html
+
+8. **TypeScript Basics — Learn from Scratch (Dokumen.pub)** — iniciante
+Projeto: To-do list, drag-and-drop app, party app React, projeto Redux
+https://dokumen.pub/typescript-basics-learn-typescript-from-scratch-and-solidify-your-skills-with-projects-9781484295229-9781484295236.html
+
+9. **Learn TypeScript (freeCodeCamp — artigos e curso gratuito)** — iniciante
+Projeto: API tipada com Express + TypeScript, CRUD com tipos seguros
+https://www.freecodecamp.org/news/learn-typescript-with-this-crash-course/
+
+10. **Effective TypeScript (blog gratuito + exemplos)** — avançado
+Projeto: 83 técnicas práticas: type narrowing, conditional types, template literals
+https://effectivetypescript.com/
+
+11. **TypeScript Playground (ferramenta + exemplos interativos)** — todos os níveis
+Projeto: Experimentar qualquer conceito TypeScript direto no browser sem instalar nada
+https://www.typescriptlang.org/play
+
+12. **Production TypeScript (blog/guia gratuito)** — avançado
+Projeto: Configuração de projeto real: tsconfig estrito, paths, build incremental
+https://www.executeprogram.com/blog/strict-typescript
+
+13. **Mastering TypeScript Second Edition (GitHub arquivado)** — intermediário
+Projeto: Padrões de design em TS: factory, observer, mediator com exemplos reais
+https://github.com/NedyUdombat/Free-Web-Development-eBooks/blob/master/book/TypeScript/Mastering%20TypeScript%20-%20Second%20Edition.pdf
+
+14. **Learning TypeScript (O'Reilly — cap. grátis GitHub)** — iniciante
+Projeto: Sistema de tipos gradual, migração de JS para TS, tooling completo
+https://www.learningtypescript.com/
+
+15. **TS for Functional Programmers (docs oficiais)** — avançado
+Projeto: Pattern matching com discriminated unions, functors, monads em TypeScript
+https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-func.html
+
+---
+
+## **POSTGRESQL**
+
+1. **Practical PostgreSQL (O'Reilly — online gratuito)** — iniciante
+Projeto: Banco de dados de livraria: CRUD, views, stored procedures, triggers
+https://www.commandprompt.com/ppbook/
+
+2. **PostgreSQL Tutorial (online interativo gratuito)** — iniciante
+Projeto: Sistema de locadora: joins, subqueries, window functions, índices
+https://www.postgresqltutorial.com/
+
+3. **PostgreSQL Notes for Professionals (GoalKicker — PDF gratuito)** — intermediário
+Projeto: 300+ exemplos: CTEs, JSONB, full-text search, particionamento
+https://goalkicker.com/PostgreSQLBook/
+
+4. **Learn PostgreSQL (Packt — repo GitHub gratuito)** — intermediário
+Projeto: Banco de blog: roles, schemas, replicação, monitoramento com pg_stat
+https://github.com/PacktPublishing/Learn-PostgreSQL
+
+5. **The Art of PostgreSQL (intro gratuita online)** — intermediário
+Projeto: SQL como linguagem de aplicação: window functions, aggregates avançados
+https://theartofpostgresql.com/
+
+6. **PostgreSQL: Up and Running (cap. grátis)** — iniciante
+Projeto: Configuração de servidor, tipos avançados JSONB, PostGIS para geo
+https://pdfroom.com/books/postgresql-up-and-running-a-practical-guide-to-the-advanced-open-source-database/zk2Aq0Ky2PJ
+
+7. **Mastering PostgreSQL 13 (PDF arquivado)** — avançado
+Projeto: Otimização de queries, locking, replicação streaming, particionamento
+https://ebooks.karbust.me/Technology/Mastering%20PostgreSQL%2013%20Build,%20Administer,%20and%20Maintain%20Database%20Applications%20Efficiently%20with%20PostgreSQL%20-%20Hans-J%C3%BCrgen%20Sch%C3%B6nig.pdf
+
+8. **PostgreSQL Documentation Oficial (sempre gratuita)** — todos os níveis
+Projeto: Referência completa: extensões, PL/pgSQL, replicação lógica
+https://www.postgresql.org/docs/current/
+
+9. **PostgreSQL Exercises (exercícios interativos gratuitos)** — iniciante
+Projeto: 80+ exercícios progressivos com banco de clube esportivo real
+https://pgexercises.com/
+
+10. **Use The Index, Luke (online gratuito)** — intermediário
+Projeto: Otimização de queries reais: explain analyze, índices compostos, slow query log
+https://use-the-index-luke.com/
+
+11. **PostgreSQL for Jobseekers (Dokumen.pub)** — intermediário
+Projeto: Instalação do zero, HA com StatefulSet K8s, monitoramento e tuning
+https://dokumen.pub/postgresql-for-jobseekers-introduction-to-postgresql-administration-for-modern-dbas-1nbsped-935551400x-9789355514004.html
+
+12. **Intro to PostgreSQL Databases with PSequel/psql** — iniciante
+Projeto: Criação de schema, relações, foreign keys, views e funções PL/pgSQL
+https://www.freecodecamp.org/news/postgresql-full-course/
+
+13. **PostgreSQL High Availability Cookbook (cap. grátis)** — avançado
+Projeto: Replicação com Patroni, pgBouncer, failover automático em produção
+https://www.packtpub.com/product/postgresql-high-availability-cookbook-second-edition/9781787288232
+
+14. **Explaining the Postgres Query Optimizer (Bruce Momjian — PDF gratuito)** — avançado
+Projeto: Análise profunda de planos de execução, estatísticas e hints de query
+https://momjian.us/main/writings/pgsql/optimizer.pdf
+
+15. **PostgreSQL Internals (Egor Rogov — online gratuito)** — avançado
+Projeto: MVCC do zero, buffer cache, WAL, VACUUM entendido por dentro
+https://postgrespro.com/community/books/internals
+
+---
+
+## **DOCKER**
+
+1. **The Docker Handbook (freeCodeCamp — gratuito)** — iniciante
+Projeto: Containerizar app Node.js, Nginx custom, docker-compose com banco de dados
+https://www.freecodecamp.org/news/the-docker-handbook/
+
+2. **Docker Cookbook (Packt — gratuito)** — intermediário
+Projeto: 100+ receitas: redes, volumes, compose, orquestração, segurança
+https://www.packtpub.com/free-ebook/docker-cookbook-second-edition/9781788626866
+
+3. **Docker — An Introduction (RIPTutorial — PDF gratuito)** — iniciante
+Projeto: Primeiros containers, Dockerfile, volumes, networking básico
+https://riptutorial.com/ebook/docker
+
+4. **Docker Deep Dive (Nigel Poulton — resumo gratuito GitHub)** — iniciante
+Projeto: Imagens multi-stage, compose stack completo, deploy em swarm
+https://github.com/rohitg00/DevOps_Books
+
+5. **Learning Docker 2nd Edition (Dokumen.pub)** — iniciante
+Projeto: Container lifecycle completo, daemon mode, imagem customizada
+https://dokumen.pub/learning-docker-2nd-edition-9781786462923-1786462923.html
+
+6. **Docker in Practice (cap. grátis)** — intermediário
+Projeto: Dev workflow com Docker, CI com Jenkins containerizado, debugging
+https://www.manning.com/books/docker-in-practice-second-edition
+
+7. **CI/CD with Docker and Kubernetes (FreeComputerBooks — gratuito)** — intermediário
+Projeto: Pipeline completo: build Docker → testes → push registry → deploy K8s
+https://freecomputerbooks.com/CI-CD-with-Docker-and-Kubernetes.html
+
+8. **Dockerfile Best Practices (documentação oficial gratuita)** — iniciante
+Projeto: Imagem otimizada: camadas, cache, multi-stage, usuário não-root
+https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
+
+9. **Docker Swarm (documentação oficial gratuita)** — intermediário
+Projeto: Cluster de 3 nós, serviços com réplicas, rolling updates, secrets
+https://docs.docker.com/engine/swarm/swarm-tutorial/
+
+10. **Play with Docker Classroom (labs gratuitos online)** — iniciante
+Projeto: Laboratórios interativos no browser: containers, compose, swarm, K8s
+https://training.play-with-docker.com/
+
+11. **Docker for Developers (cap. grátis)** — intermediário
+Projeto: Ambiente de dev reproduzível, hot-reload, debug remoto, multi-serviço
+https://www.packtpub.com/product/docker-for-developers/9781789536058
+
+12. **Definitive Guide to Docker 2023 (PDF gratuito — LinkedIn)** — iniciante
+Projeto: Do conceito de containerização ao Docker Compose completo
+https://lnkd.in/dT7PrHAJ
+
+13. **Docker Security (Project Nautilus — PDF gratuito)** — avançado
+Projeto: Scanning de vulnerabilidades, rootless containers, AppArmor, Seccomp
+https://info.aquasec.com/docker-security
+
+14. **The Docker Book (GitHub arquivado)** — iniciante
+Projeto: Deploy de WordPress + MySQL, app Rails em container, ambiente de CI
+https://github.com/AngelSanchezT/books-1/blob/master/docker/the-docker-book.pdf
+
+15. **Docker Mastery (Udemy — aulas gratuitas + docs)** — todos os níveis
+Projeto: App de votação multi-container, swarm em produção, Kubernetes intro
+https://docs.docker.com/get-started/
+
+---
+
+## **HTTP / APIs**
+
+1. **RESTful Web APIs (O'Reilly — online gratuito)** — intermediário
+Projeto: API hipermídia com HAL e JSON-LD, cliente que descobre endpoints sozinho
+https://freecomputerbooks.com/RESTful-Web-APIs.html
+
+2. **Web API Design: The Missing Link (Apigee Google — PDF gratuito)** — iniciante
+Projeto: Design de API REST idiomática: URLs, verbos, versionamento, paginação
+https://cloud.google.com/files/apigee/apigee-web-api-design-the-missing-link-ebook.pdf
+
+3. **REST API Design Rulebook (O'Reilly — PDF arquivado)** — iniciante
+Projeto: API de loja online seguindo as 7 regras de URI, métodos e representações
+https://pepa.holla.cz/wp-content/uploads/2016/01/REST-API-Design-Rulebook.pdf
+
+4. **Undisturbed REST (MuleSoft — gratuito)** — intermediário
+Projeto: Ciclo completo de design de API: modelagem RAML, versionamento, lifecycle
+https://freecomputerbooks.com/Undisturbed-REST.html
+
+5. **HTTP: The Definitive Guide (cap. grátis O'Reilly)** — intermediário
+Projeto: Servidor HTTP do zero, cache, autenticação, HTTPS com TLS próprio
+https://www.oreilly.com/library/view/http-the-definitive/1565925092/
+
+6. **Building APIs You Won't Hate (Phil Sturgeon — grátis online)** — intermediário
+Projeto: API de rede social completa: auth OAuth2, paginação cursor, versionamento
+https://apisyouwonthate.com/books/build-apis-you-wont-hate/
+
+7. **APIs: A Strategy Guide (O'Reilly — cap. grátis)** — iniciante
+Projeto: Estratégia de API: produtos, monetização, gestão de versões e developer portal
+https://www.oreilly.com/library/view/apis-a-strategy/9781449321932/
+
+8. **Designing Web APIs (O'Reilly — cap. grátis)** — intermediário
+Projeto: API de música estilo Spotify: webhooks, eventos, SDK gerado automaticamente
+https://www.oreilly.com/library/view/designing-web-apis/9781492026914/
+
+9. **OpenAPI Specification Docs (Swagger — gratuito)** — iniciante
+Projeto: Documentação interativa de API: spec YAML, validação, mock server, codegen
+https://swagger.io/specification/
+
+10. **Postman Learning Center (gratuito)** — iniciante
+Projeto: Testar e documentar API real: collections, environments, testes automatizados
+https://learning.postman.com/
+
+11. **HTTP/2 in Action (cap. grátis Manning)** — intermediário
+Projeto: Servidor HTTP/2 com server push, multiplexing, performance vs HTTP/1.1
+https://www.manning.com/books/http2-in-action
+
+12. **API Security in Action (cap. grátis Manning)** — avançado
+Projeto: API com OAuth2, JWT, rate limiting, PKCE, token revogação
+https://www.manning.com/books/api-security-in-action
+
+13. **Hands-On RESTful API Design Patterns (Dokumen.pub)** — avançado
+Projeto: Gateway pattern, aggregator, BFF — API de e-commerce multi-camada
+https://dokumen.pub/hands-on-restful-api-design-patterns-and-best-practices-javatrue-pdf-1nbsped-9781788992664.html
+
+14. **GraphQL — Learn (docs oficiais — gratuito)** — iniciante
+Projeto: API de blog com queries, mutations, subscriptions e schema tipado
+https://graphql.org/learn/
+
+15. **Web API Design Crafting Interfaces (Apigee — PDF gratuito)** — iniciante
+Projeto: Refatorar API orientada a verbos para API orientada a recursos REST
+https://pages.apigee.com/rs/apigee/images/api-design-ebook-2012-03.pdf
+
+---
+
+## **TESTING**
+
+1. **TDD by Example (Kent Beck — Internet Archive gratuito)** — iniciante
+Projeto: Dois projetos completos TDD do zero: Money (multi-moeda) e xUnit próprio
+https://archive.org/details/est-driven-development-by-example
+
+2. **TDD — Extensive Tutorial (Leanpub + GitHub — gratuito)** — iniciante
+Projeto: App de reserva de ingressos com TDD em C#/Java/JS do zero ao fim
+https://leanpub.com/tdd-ebook
+
+3. **Test-Driven Development with Python (O'Reilly — CC gratuito)** — iniciante
+Projeto: To-do list web completo com Django, Selenium, testes funcionais e unitários
+https://www.obeythetestinggoat.com/
+
+4. **Learn Go with Tests (online gratuito)** — iniciante
+Projeto: App bancária, servidor HTTP e servidor de poker desenvolvidos 100% com TDD
+https://quii.gitbook.io/learn-go-with-tests/
+
+5. **Practical Software Testing (SoftwareTestingHelp — PDF gratuito)** — iniciante
+Projeto: Plano de testes completo, casos de teste, bug report, test management
+https://www.softwaretestinghelp.com/practical-software-testing-new-free-ebook-download/
+
+6. **Unit Testing Principles, Practices and Patterns (cap. grátis Manning)** — intermediário
+Projeto: Refatoração de suite de testes ruim para suite confiável e de fácil manutenção
+https://www.manning.com/books/unit-testing
+
+7. **The Art of Unit Testing (cap. grátis Manning)** — iniciante
+Projeto: Testes de app legada com mocks, stubs e fakes em JavaScript/TypeScript
+https://www.manning.com/books/the-art-of-unit-testing-third-edition
+
+8. **Testing JavaScript Applications (cap. grátis Manning)** — intermediário
+Projeto: Suite completa para app Node.js: Jest, Cypress, testes de integração e E2E
+https://www.manning.com/books/testing-javascript-applications
+
+9. **How Google Tests Software (cap. grátis)** — avançado
+Projeto: Estratégia de testes em escala: SDET, testing at Google, shift-left testing
+https://www.oreilly.com/library/view/how-google-tests/9780132851572/
+
+10. **Explore It! — Exploratory Testing (cap. grátis)** — intermediário
+Projeto: Tours de teste exploratório em apps reais, charters e session-based testing
+https://pragprog.com/titles/ehxta/explore-it/
+
+11. **BDD in Action (cap. grátis Manning)** — intermediário
+Projeto: App de seguro com Cucumber/Gherkin, especificações executáveis, living docs
+https://www.manning.com/books/bdd-in-action-second-edition
+
+12. **Software Testing: A Craftsman's Approach (cap. grátis)** — intermediário
+Projeto: Particionamento de equivalência, boundary values, teste de mutação
+https://www.routledge.com/Software-Testing-A-Craftsmans-Approach-Fifth-Edition/Jorgensen/p/book/9780367470883
+
+13. **Selenium WebDriver 3 Practical Guide (cap. grátis)** — iniciante
+Projeto: Suite E2E automatizado para app web real com Selenium + Python/Java
+https://www.packtpub.com/product/selenium-webdriver-3-practical-guide-second-edition/9781788999762
+
+14. **The Cucumber Book (cap. grátis)** — intermediário
+Projeto: App de banco com BDD, gherkin em PT-BR, steps compartilhados entre times
+https://pragprog.com/titles/hwcuc2/the-cucumber-book-second-edition/
+
+15. **Testing Microservices with Mountebank (cap. grátis Manning)** — avançado
+Projeto: Test doubles de serviços externos: impersonation, stubs de API de terceiros
+https://www.manning.com/books/testing-microservices-with-mountebank
 ---
 
 ---
